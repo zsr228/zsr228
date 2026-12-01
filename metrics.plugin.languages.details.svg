@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="295.0680812934449" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="295.0680812934449" y="0" width="125.4176717711697" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="420.4857530646146" y="0" width="31.50774565813713" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="451.9934987227517" y="0" width="8.006501277248278" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="294.92013997718743" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="294.92013997718743" y="0" width="125.58542475149095" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="420.5055647286784" y="0" width="31.491948295899448" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="451.9975130245778" y="0" width="8.002486975422135" height="8" fill="#dea584"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -37,7 +37,7 @@
                             </div>
                             <small>
                                 <div>2.38 MB</div>
-                                <div>64.15%</div>
+                                <div>64.11%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -63,7 +63,7 @@
                             </div>
                             <small>
                                 <div>1.01 MB</div>
-                                <div>27.26%</div>
+                                <div>27.3%</div>
                             </small>
                         </div>
                         <div class="field language details">
