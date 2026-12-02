@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="294.92013997718743" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="294.92013997718743" y="0" width="125.58542475149095" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="420.5055647286784" y="0" width="31.491948295899448" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="451.9975130245778" y="0" width="8.002486975422135" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="287.2049685208014" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="287.2049685208014" y="0" width="126.65141482739848" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="413.85638334819987" y="0" width="31.036316869542514" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="444.8927002177424" y="0" width="15.107299782257629" height="8" fill="#012456"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -37,7 +37,7 @@
                             </div>
                             <small>
                                 <div>2.38 MB</div>
-                                <div>64.11%</div>
+                                <div>62.44%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -48,8 +48,8 @@
                                 CSS
                             </div>
                             <small>
-                                <div>254 kB</div>
-                                <div>6.85%</div>
+                                <div>257 kB</div>
+                                <div>6.75%</div>
                             </small>
                         </div>
                     </section>
@@ -62,20 +62,20 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>1.01 MB</div>
-                                <div>27.3%</div>
+                                <div>1.05 MB</div>
+                                <div>27.53%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#dea584" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#012456" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Rust
+                                PowerShell
                             </div>
                             <small>
-                                <div>64.6 kB</div>
-                                <div>1.74%</div>
+                                <div>125 kB</div>
+                                <div>3.28%</div>
                             </small>
                         </div>
                     </section>
